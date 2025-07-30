@@ -17,7 +17,7 @@ mk [filename_or_directory] [options]
 
 ## Options Reference
 
-### `--template=<template>` or `-t <template>`
+### `--template <template>` or `-t <template>`
 
 Specifies a template to use for file creation.
 
@@ -26,7 +26,7 @@ Specifies a template to use for file creation.
 -   **Example**:
     ```bash
     # Both of these commands will use the python.py template
-    mk my_app.py --template=python.py
+    mk my_app.py --template python.py
     mk my_app.py -t python
     ```
 
@@ -51,7 +51,7 @@ Disables all template logic for the current command.
     mk my_script.py --no-template
     ```
 
-### `--list=<file>` or `-l <file>`
+### `--list <file>` or `-l <file>`
 
 Creates files and directories from a list in a specified file.
 
@@ -59,10 +59,10 @@ Creates files and directories from a list in a specified file.
 -   **Behavior**: See the **[List Mode](List-Mode.md)** page for a detailed guide.
 -   **Example**:
     ```bash
-    mk --list=my_project_files.txt
+    mk --list my_project_files.txt
     ```
 
-### `--chmod=<mode>`
+### `--chmod <mode>`
 
 Sets the permissions for the created file or directory.
 
@@ -70,7 +70,7 @@ Sets the permissions for the created file or directory.
 -   **Example**:
     ```bash
     # Creates an executable script
-    mk my_script.sh --chmod=755
+    mk my_script.sh --chmod 755
     ```
 
 ### `--open` or `-o`
