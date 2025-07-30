@@ -1,3 +1,4 @@
+<br>
 <div align="center">
    <img src="https://github.com/NoahBRostant/JustMakeIt/blob/main/assets/logo.png?raw=true" width="75px" alt="Project Logo" />
     <h1>JustMakeIt</h1>
