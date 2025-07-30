@@ -13,8 +13,8 @@ This wiki provides a comprehensive guide to all of `mk`'s features, from basic f
 
 ## Where to Go Next
 
--   **[Getting Started](Getting-Started.md)**: Learn how to install and set up `mk` on your system.
--   **[Commands and Options](Commands-and-Options.md)**: A detailed reference for all the available command-line flags.
--   **[Templates and Placeholders](Templates-and-Placeholders.md)**: An in-depth guide to creating and using templates and placeholders.
--   **[List Mode](List-Mode.md)**: Master the powerful list mode to automate project scaffolding.
--   **[Comparisons](Comparisons.md)**: See how `mk` stacks up against `touch` and `mkdir`.
+-   **[Getting Started](Getting-Started)**: Learn how to install and set up `mk` on your system.
+-   **[Commands and Options](Commands-and-Options)**: A detailed reference for all the available command-line flags.
+-   **[Templates and Placeholders](Templates-and-Placeholders)**: An in-depth guide to creating and using templates and placeholders.
+-   **[List Mode](List-Mode)**: Master the powerful list mode to automate project scaffolding.
+-   **[Comparisons](Comparisons)**: See how `mk` stacks up against `touch` and `mkdir`.
