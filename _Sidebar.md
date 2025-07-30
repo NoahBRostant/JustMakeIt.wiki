@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Commands and Options](Commands-and-Options)
+- [Templates and Placeholders](Templates-and-Placeholders)
+- [List Mode](List-Mode)
+- [Comparisons](Comparisons)
